@@ -46,15 +46,15 @@ export const useRoom = () => {
 
     switchingRef.current = true;
 
-    // ✅ Leave safely (NO track destroy)
+ 
     room.leave();
 
-    // ✅ Wait for SDK cleanup
+    
     await new Promise((r) => setTimeout(r, 1000));
 
     setRoom(null);
 
-    // ✅ Join new room using SAME tracks
+    
     await joinRoom(meetingId);
 
     switchingRef.current = false;

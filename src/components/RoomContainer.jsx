@@ -7,7 +7,7 @@ const RoomContainer = ({ meetingId }) => {
 
   useEffect(() => {
     joinRoom(meetingId);
-  }, [meetingId, joinRoom]); // ✅ fixed
+  }, [meetingId, joinRoom]); 
 
   return <RoomView room={room} />;
 };
